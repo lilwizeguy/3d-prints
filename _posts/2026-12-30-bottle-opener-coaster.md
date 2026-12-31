@@ -9,6 +9,8 @@ I've always liked the idea of making everyday objects a little more useful. A co
 
 This project is my take on the [Bottle Opener Coasters v2 by LoftedGoods](https://thangs.com/designer/LoftedGoods/3d-model/Bottle%20Opener%20Coasters%20v2-1376000). I wanted to retain the functionality of the original while giving it a cleaner, more industrial look.
 
+**[Download the coaster model on MakerWorld](https://makerworld.com/en/models/3956413-coaster-with-bottle-opener#profileId-4610089)**
+
 ![Finished blue coaster with a cork insert](https://github.com/user-attachments/assets/be4df7b3-5c53-4675-ac6f-5b7ef4fb97ce)
 
 *The finished coaster, viewed from above.*
@@ -64,8 +66,6 @@ I printed the prototype in blue PLA on my Bambu Lab X2D. A useful starting point
 ## What's next
 
 Blue was the filament I had available for the first prototype, and I actually like how it turned out. I plan to print a set in matte forest green and charcoal, along with a minimalist holder for four coasters. I'm also exploring a thinner version without the bottle opener for situations where that extra functionality isn't necessary.
-
-<!-- TODO: Add a MakerWorld model link once it is published. -->
 
 ## Credits
 
