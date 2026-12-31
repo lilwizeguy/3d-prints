@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}{% unless page.url == '/' %} | Manny Makes{% endunless %}</title>
+  <style>
+    html { background: #fff; }
+    body { color: #212121; font-family: Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 300; line-height: 1.5; }
+    .wrapper { max-width: 50%; margin: 0 auto; padding: 25px 0 35px; }
+    h1, h2, h3 { font-weight: 500; }
+    a { color: #666; font-weight: 500; text-decoration: none; }
+    a:hover, a:focus-visible { color: #212121; text-decoration: underline; }
+    article img, main img { max-width: 100%; height: auto; }
+    pre { overflow-x: auto; background: #f5f5f5; padding: 16px; }
+    time { display: block; color: #666; font-size: 0.85em; }
+    .post-preview { margin-bottom: 24px; }
+    .post-preview p { margin-top: 4px; }
+    footer { margin-top: 40px; }
+    footer a + a { margin-left: 16px; }
+    @media(max-width: 800px) { .wrapper { max-width: none; padding: 16px 16px 30px; } }
+  </style>
+</head>
+<body>
+  <main class="wrapper">
+    {% if page.collection == 'posts' %}<a href="{{ '/' | relative_url }}">Manny Makes</a>{% endif %}
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.date %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% endif %}
+    {{ content }}
+    <footer>
+      <a href="https://iamirtharaj.me/">Personal website</a>
+      <a href="https://github.com/lilwizeguy/manny-makes">GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>
