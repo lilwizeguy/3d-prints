@@ -5,9 +5,9 @@ description: "A 3D-printed coaster with a cork insert, an integrated bottle open
 tags: [3D printing, home, functional design]
 ---
 
-I've always liked the idea of making everyday objects a little more useful. A coaster is a fairly simple object, so naturally I decided to make one with a bottle opener and a hidden magnet.
+It's been about a month since I got my Bambu Lab X2D. Up until now, I've mostly been printing existing designs from MakerWorld, but I'm starting to make the transition from printing other people's models to creating my own. This coaster felt like a good place to start.
 
-This project is my take on the [Bottle Opener Coasters v2 by LoftedGoods](https://thangs.com/designer/LoftedGoods/3d-model/Bottle%20Opener%20Coasters%20v2-1376000). I wanted to retain the functionality of the original while giving it a cleaner, more industrial look.
+The concept of a coaster with a built-in bottle opener and a magnet to catch bottle caps isn't new. This project is my remix of the [Bottle Opener Coasters v2 by LoftedGoods](https://thangs.com/designer/LoftedGoods/3d-model/Bottle%20Opener%20Coasters%20v2-1376000). I wanted to preserve the functionality of the original while making a few changes to the design.
 
 **[Download the coaster model on MakerWorld](https://makerworld.com/en/models/3956413-coaster-with-bottle-opener#profileId-4610089)**
 
@@ -24,7 +24,11 @@ The coaster combines four features:
 - An embedded magnet that catches the bottle cap after opening.
 - Four rubber feet to prevent the coaster from sliding around or scratching the table.
 
-I made the sides straighter and kept the outer shell visually simple. The cork sits slightly above the shell, creating a small but intentional transition between the two materials. I also wanted the magnet to be invisible from the outside, so it is completely enclosed within the print.
+### What's different in my remix
+
+- **Hidden magnet.** Instead of leaving the magnet exposed, I embedded it inside the printed body. The print pauses at layer 61 in my original profile so I can superglue the disc magnet into its pocket and resume printing, concealing it completely.
+- **Straighter edges.** I gave the outer shell straighter side walls for a cleaner, more industrial look.
+- **Raised cork insert.** The cork sits approximately 0.6 mm above the printed shell, creating a subtle transition between the two materials.
 
 ![Underside of the coaster with integrated metal bottle opener and four clear rubber feet](https://github.com/user-attachments/assets/0f2c861e-f24a-4dda-92fc-f20ced3c3823)
 
