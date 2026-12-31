@@ -9,7 +9,9 @@ I've always liked the idea of making everyday objects a little more useful. A co
 
 This project is my take on the [Bottle Opener Coasters v2 by LoftedGoods](https://thangs.com/designer/LoftedGoods/3d-model/Bottle%20Opener%20Coasters%20v2-1376000). I wanted to retain the functionality of the original while giving it a cleaner, more industrial look.
 
-<!-- TODO: Replace these prototype photographs with finished-product photography. -->
+![Finished blue coaster with a cork insert](https://github.com/user-attachments/assets/be4df7b3-5c53-4675-ac6f-5b7ef4fb97ce)
+
+*The finished coaster, viewed from above.*
 
 ## The design
 
@@ -22,9 +24,9 @@ The coaster combines four features:
 
 I made the sides straighter and kept the outer shell visually simple. The cork sits slightly above the shell, creating a small but intentional transition between the two materials. I also wanted the magnet to be invisible from the outside, so it is completely enclosed within the print.
 
-![Early bottle opener fit test in blue PLA](https://github.com/user-attachments/assets/e29065ed-4fd6-470c-834a-0482a148ad19)
+![Underside of the coaster with integrated metal bottle opener and four clear rubber feet](https://github.com/user-attachments/assets/0f2c861e-f24a-4dda-92fc-f20ced3c3823)
 
-*Prototype: testing the fit of the metal opener before committing to a full print.*
+*The underside reveals the recessed opener and four rubber feet. The magnet is concealed inside the print.*
 
 ## Prototyping and iteration
 
@@ -32,9 +34,9 @@ One of the most important lessons from this project was to print small test piec
 
 I took a similar approach with the cork insert and the magnet. The cork is nominally 100 mm in diameter and 5 mm thick; the recess in my design is 101 mm in diameter and 4.4 mm deep, leaving approximately 0.6 mm of cork proud of the shell.
 
-![Checking how the cork insert sits above the printed shell](https://github.com/user-attachments/assets/5b632b91-a8fd-4acf-8fdb-32e908493c97)
+![Finished blue coaster supporting a coffee cup](https://github.com/user-attachments/assets/2c24b09e-30ac-41e9-9244-47cb24473229)
 
-*Prototype: checking the height of the cork against the printed shell.*
+*The finished coaster in everyday use.*
 
 ## Hardware
 
