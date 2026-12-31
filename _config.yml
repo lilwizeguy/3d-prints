@@ -1,0 +1,12 @@
+title: Manny Makes
+description: A journal of 3D printing projects, prototypes, and lessons learned.
+url: "https://iamirtharaj.me"
+baseurl: "/manny-makes"
+timezone: America/Los_Angeles
+permalink: /projects/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: default
