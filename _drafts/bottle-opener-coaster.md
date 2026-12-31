@@ -1,0 +1,70 @@
+---
+layout: default
+title: "The Overengineered Coaster"
+description: "A 3D-printed coaster with a cork insert, an integrated bottle opener, rubber feet, and a hidden magnet that catches bottle caps."
+tags: [3D printing, home, functional design]
+---
+
+I've always liked the idea of making everyday objects a little more useful. A coaster is a fairly simple object, so naturally I decided to make one with a bottle opener and a hidden magnet.
+
+This project is my take on the [Bottle Opener Coasters v2 by LoftedGoods](https://thangs.com/designer/LoftedGoods/3d-model/Bottle%20Opener%20Coasters%20v2-1376000). I wanted to retain the functionality of the original while giving it a cleaner, more industrial look.
+
+<!-- TODO: Replace these prototype photographs with finished-product photography. -->
+
+## The design
+
+The coaster combines four features:
+
+- A cork surface that absorbs condensation and protects the bottom of a glass.
+- An integrated metal bottle opener on the underside.
+- An embedded magnet that catches the bottle cap after opening.
+- Four rubber feet to prevent the coaster from sliding around or scratching the table.
+
+I made the sides straighter and kept the outer shell visually simple. The cork sits slightly above the shell, creating a small but intentional transition between the two materials. I also wanted the magnet to be invisible from the outside, so it is completely enclosed within the print.
+
+![Early bottle opener fit test in blue PLA](https://github.com/user-attachments/assets/e29065ed-4fd6-470c-834a-0482a148ad19)
+
+*Prototype: testing the fit of the metal opener before committing to a full print.*
+
+## Prototyping and iteration
+
+One of the most important lessons from this project was to print small test pieces before printing the complete design. My first opener recess was too loose, and the screw holes did not align properly. Rather than waste a full coaster's worth of filament on every iteration, I printed a small fit gauge and adjusted the recess and screw spacing until the hardware fit.
+
+I took a similar approach with the cork insert and the magnet. The cork is nominally 100 mm in diameter and 5 mm thick; the recess in my design is 101 mm in diameter and 4.4 mm deep, leaving approximately 0.6 mm of cork proud of the shell.
+
+![Checking how the cork insert sits above the printed shell](https://github.com/user-attachments/assets/5b632b91-a8fd-4acf-8fdb-32e908493c97)
+
+*Prototype: checking the height of the cork against the printed shell.*
+
+## Hardware
+
+| Component | Quantity per coaster |
+| --- | ---: |
+| [100 mm cork insert](https://www.amazon.com/dp/B08PZ15J2N) | 1 |
+| [Metal bottle opener and included screws](https://www.amazon.com/dp/B09T6JSB51) | 1 opener, 2 screws |
+| [Disc magnet](https://www.amazon.com/dp/B0GY32LRCR) | 1 |
+| [Rubber/silicone feet](https://www.amazon.com/dp/B0DXH5D1FQ) | 4 |
+| PLA filament | As required |
+| Super glue | As required |
+
+The finished printed body measures approximately 112 mm across and 17.6 mm tall, excluding the protruding cork and feet.
+
+## Printing and assembly
+
+I printed the prototype in blue PLA on my Bambu Lab X2D. A useful starting point for this design is a 0.2 mm layer height, five walls, and 35% gyroid infill. Use the cork-side-down orientation and inspect the supports and magnet pocket in the slicer preview.
+
+1. Slice the model and add a pause immediately before the first layer that seals the magnet pocket. In my original slice this was layer 61; the exact layer can vary depending on orientation and profile, so verify it in the preview.
+2. At the pause, insert the disc magnet into the open pocket with a small amount of super glue. Make sure it is fully seated below the next print layer, with no excess adhesive or exposed hardware in the nozzle's path. Let the adhesive set before resuming the print.
+3. Once the print is complete, remove any supports and check that the metal opener sits flush in its recess. Fasten it with the two included screws.
+4. Apply a small amount of super glue to the cork recess, press the cork insert into place, and allow the glue to cure according to its instructions. This keeps the cork from falling out when the coaster is inverted to open a bottle.
+5. Install the four adhesive rubber feet in their recesses. Test that the coaster rests evenly and that the magnet catches a bottle cap.
+
+## What's next
+
+Blue was the filament I had available for the first prototype, and I actually like how it turned out. I plan to print a set in matte forest green and charcoal, along with a minimalist holder for four coasters. I'm also exploring a thinner version without the bottle opener for situations where that extra functionality isn't necessary.
+
+<!-- TODO: Add a MakerWorld model link once it is published. -->
+
+## Credits
+
+Inspired by [LoftedGoods' Bottle Opener Coasters v2](https://thangs.com/designer/LoftedGoods/3d-model/Bottle%20Opener%20Coasters%20v2-1376000). My remix focuses on the concealed magnet, straighter edges, and raised cork surface.
