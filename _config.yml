@@ -1,7 +1,7 @@
 title: 3D Prints
 description: A journal of 3D printing projects, prototypes, and lessons learned.
 url: "https://iamirtharaj.me"
-baseurl: "/manny-makes"
+baseurl: "/3d-prints"
 timezone: America/Los_Angeles
 permalink: /projects/:title/
 defaults:
